@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>大阪京都旅行｜1/13–1/19</title>
+  <meta name="theme-color" content="#111827" />
+  <meta name="description" content="我和女友的大阪京都旅行（1/13–1/19）行程與清單" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="app-header">
+    <div class="title">
+      <div class="badge">TRIP</div>
+      <div>
+        <h1>大阪 × 京都</h1>
+        <p class="subtitle">1/13 – 1/19｜我和女友的行程小本本</p>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button class="chip" id="btnToday">跳到今天</button>
+      <button class="chip" id="btnExpandAll">全部展開</button>
+      <button class="chip" id="btnCollapseAll">全部收合</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card hero">
+      <div class="hero-left">
+        <h2>行程總覽</h2>
+        <p class="muted">
+          先用模板把骨架搭好，之後你只要把景點名字、時間、連結換掉就行。
+        </p>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-num" id="daysCount">7</div>
+            <div class="stat-label">Days</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">大阪</div>
+            <div class="stat-label">Osaka</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">京都</div>
+            <div class="stat-label">Kyoto</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="mini-card">
+          <div class="mini-title">快速入口</div>
+          <div class="mini-actions">
+            <a class="btn" target="_blank"
+               href="https://www.google.com/maps/search/?api=1&query=Osaka%20Station">
+               開地圖（先用大阪站）
+            </a>
+            <button class="btn ghost" id="btnInstallHint">iPhone 加到主畫面</button>
+          </div>
+          <div class="hint" id="installHint" hidden>
+            iPhone Safari：分享 →「加入主畫面」即可像 App。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <section class="card">
+        <div class="card-header">
+          <h2>每日行程</h2>
+          <div class="muted small">點一天展開/收合</div>
+        </div>
+
+        <div class="days" id="days">
+          <!-- Day 1 -->
+          <details class="day" open data-date="2026-01-13">
+            <summary>
+              <div class="day-left">
+                <span class="day-tag">Day 1</span>
+                <div class="day-title">1/13（二）抵達大阪</div>
+              </div>
+              <div class="day-right">
+                <span class="pill">入住</span>
+                <span class="pill">心齋橋</span>
+              </div>
+            </summary>
+            <div class="day-body">
+              <ul class="timeline">
+                <li>
+                  <div class="time">晚上</div>
+                  <div class="content">
+                    <div class="item-title">到飯店 / check-in</div>
+                    <div class="muted small">把飯店地址之後貼上，這裡可加地圖連結</div>
+                  </div>
+                </li>
+                <li>
+                  <div class="time">宵夜</div>
+                  <div class="content">
+                    <div class="item-title">道頓堀隨便吃</div>
+                    <div class="actions">
+                      <a target="_blank" class="link"
+                         href="https://www.google.com/maps/search/?api=1&query=Dotonbori">
+                        開地圖
+                      </a>
+                    </div>
+                  </div>
+                </li>
+              </ul>
+              <div class="note">
+                <b>備註：</b> 這天不要排太滿，先逛街找手感。
+              </div>
+            </div>
+          </details>
+
+          <!-- Day 2 -->
+          <details class="day" data-date="2026-01-14">
+            <summary>
+              <div class="day-left">
+                <span class="day-tag">Day 2</span>
+                <div class="day-title">1/14（三）大阪市區</div>
+              </div>
+              <div class="day-right">
+                <span class="pill">景點</span>
+                <span class="pill">購物</span>
+              </div>
+            </summary>
+            <div class="day-body">
+              <ul class="timeline">
+                <li>
+                  <div class="time">上午</div>
+                  <div class="content">
+                    <div class="item-title">大阪城 / 周邊</div>
+                    <div class="actions">
+                      <a target="_blank" class="link"
+                         href="https://www.google.com/maps/search/?api=1&query=Osaka%20Castle">
+                        開地圖
+                      </a>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <div class="time">下午</div>
+                  <div class="content">
+                    <div class="item-title">梅田逛街</div>
+                    <div class="muted small">百貨 / 地下街 / 天空展望台（可選）</div>
+                  </div>
+                </li>
+                <li>
+                  <div class="time">晚上</div>
+                  <div class="content">
+                    <div class="item-title">難波/心齋橋吃喝</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Day 3 -->
+          <details class="day" data-date="2026-01-15">
+            <summary>
+              <div class="day-left">
+                <span class="day-tag">Day 3</span>
+                <div class="day-title">1/15（四）行程待填</div>
+              </div>
+              <div class="day-right">
+                <span class="pill">TODO</span>
+              </div>
+            </summary>
+            <div class="day-body">
+              <div class="empty">
+                這天你之後丟我：<b>要去的點</b>、<b>大概時段</b>、<b>想吃什麼</b>，我幫你排到順又不累。
+              </div>
+            </div>
+          </details>
+
+          <!-- Day 4 -->
+          <details class="day" data-date="2026-01-16">
+            <summary>
+              <div class="day-left">
+                <span class="day-tag">Day 4</span>
+                <div class="day-title">1/16（五）大阪→京都</div>
+              </div>
+              <div class="day-right">
+                <span class="pill">移動</span>
+                <span class="pill">京都</span>
+              </div>
+            </summary>
+            <div class="day-body">
+              <ul class="timeline">
+                <li>
+                  <div class="time">上午</div>
+                  <div class="content">
+                    <div class="item-title">退房 / 移動到京都</div>
+                    <div class="muted small">新幹線/電車看你</div>
+                  </div>
+                </li>
+                <li>
+                  <div class="time">下午</div>
+                  <div class="content">
+                    <div class="item-title">京都散步（先抓一區）</div>
+                    <div class="muted small">祇園 / 河原町 / 四條一帶都行</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Day 5 -->
+          <details class="day" data-date="2026-01-17">
+            <summary>
+              <div class="day-left">
+                <span class="day-tag">Day 5</span>
+                <div class="day-title">1/17（六）京都重點</div>
+              </div>
+              <div class="day-right">
+                <span class="pill">寺社</span>
+                <span class="pill">拍照</span>
+              </div>
+            </summary>
+            <div class="day-body">
+              <ul class="timeline">
+                <li>
+                  <div class="time">早上</div>
+                  <div class="content">
+                    <div class="item-title">伏見稻荷（或清水寺擇一）</div>
+                  </div>
+                </li>
+                <li>
+                  <div class="time">下午</div>
+                  <div class="content">
+                    <div class="item-title">嵐山（可選）</div>
+                  </div>
+                </li>
+                <li>
+                  <div class="time">晚上</div>
+                  <div class="content">
+                    <div class="item-title">河原町/先斗町吃飯</div>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </details>
+
+          <!-- Day 6 -->
+          <details class="day" data-date="2026-01-18">
+            <summary>
+              <div class="day-left">
+                <span class="day-tag">Day 6</span>
+                <div class="day-title">1/18（日）自由日</div>
+              </div>
+              <div class="day-right">
+                <span class="pill">補漏</span>
+                <span class="pill">購物</span>
+              </div>
+            </summary>
+            <div class="day-body">
+              <div class="empty">
+                這天最適合：前幾天沒逛到的、或加一天近郊（宇治/奈良/貴船）。
+              </div>
+            </div>
+          </details>
+
+          <!-- Day 7 -->
+          <details class="day" data-date="2026-01-19">
+            <summary>
+              <div class="day-left">
+                <span class="day-tag">Day 7</span>
+                <div class="day-title">1/19（一）回程</div>
+              </div>
+              <div class="day-right">
+                <span class="pill">返程</span>
+              </div>
+            </summary>
+            <div class="day-body">
+              <ul class="timeline">
+                <li>
+                  <div class="time">上午</div>
+                  <div class="content">
+                    <div class="item-title">退房 / 最後採買</div>
+                  </div>
+                </li>
+                <li>
+                  <div class="time">下午</div>
+                  <div class="content">
+                    <div class="item-title">前往機場/車站</div>
+                  </div>
+                </li>
+              </ul>
+              <div class="note">
+                <b>備註：</b> 記得留時間買伴手禮，不要最後一天爆走。
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <h2>清單</h2>
+          <div class="muted small">你先把想法丟進來，之後我幫你整理成最順動線</div>
+        </div>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="food">必吃</button>
+          <button class="tab" data-tab="spots">必去</button>
+          <button class="tab" data-tab="buy">購物</button>
+          <button class="tab" data-tab="notes">備忘</button>
+        </div>
+
+        <div class="tabpanes">
+          <div class="pane active" id="tab-food">
+            <ul class="checklist">
+              <li><input type="checkbox"> 章魚燒</li>
+              <li><input type="checkbox"> 一蘭/拉麵</li>
+              <li><input type="checkbox"> 燒肉/居酒屋</li>
+              <li><input type="checkbox"> 抹茶甜點（京都）</li>
+            </ul>
+          </div>
+          <div class="pane" id="tab-spots">
+            <ul class="checklist">
+              <li><input type="checkbox"> 道頓堀</li>
+              <li><input type="checkbox"> 大阪城</li>
+              <li><input type="checkbox"> 伏見稻荷 or 清水寺</li>
+              <li><input type="checkbox"> 祇園/花見小路</li>
+            </ul>
+          </div>
+          <div class="pane" id="tab-buy">
+            <ul class="checklist">
+              <li><input type="checkbox"> 藥妝（心齋橋/梅田）</li>
+              <li><input type="checkbox"> 伴手禮（機場前/最後一天）</li>
+              <li><input type="checkbox"> UNIQLO/GU</li>
+            </ul>
+          </div>
+          <div class="pane" id="tab-notes">
+            <ul class="bullets">
+              <li>住宿地址＆Check-in 時間</li>
+              <li>交通票券（ICOCA/關西周遊）</li>
+              <li>每天回飯店前：先把隔天路線確認</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="card-header">
+          <h2>緊急資訊</h2>
+          <div class="muted small">先放模板，之後你貼真的</div>
+        </div>
+        <div class="kv">
+          <div class="k">飯店 1</div><div class="v muted">（待填）</div>
+          <div class="k">飯店 2</div><div class="v muted">（待填）</div>
+          <div class="k">航班/車次</div><div class="v muted">（待填）</div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="muted">Made for us ✿</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
